@@ -1,0 +1,9 @@
+
+    Artificial Intelligence is transforming the world. Machine learning models can now understand 
+    and generate human language with remarkable accuracy. Large Language Models like GPT and Claude 
+    are trained on vast amounts of text data. They use transformer architecture which was introduced 
+    in 2017. The key innovation was the attention mechanism which allows models to process 
+    sequences in parallel. RAG or Retrieval Augmented Generation combines search with generation 
+    for more accurate and grounded responses. This technique is widely used in production systems 
+    where accuracy and source attribution are important.
+    
